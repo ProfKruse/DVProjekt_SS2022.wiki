@@ -1,6 +1,6 @@
 * *Wiki*
 *** * * [[.][Home]]
-*** * * [[www.w-hs.de][WebAnwendung]]
+*** * * [[https://www.w-hs.de][WebAnwendung]]
 * *Projektakte*
 *** * * [[test.html][Projektauftrag]]
 *** * * [[test2.html][Projektstrukturplan]]
