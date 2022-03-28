@@ -3,7 +3,7 @@
 *** * * [[https://www.w-hs.de][WebAnwendung]]
 * *Projektakte*
 *** * * [[test.html][Projektauftrag]]
-*** * * [[test2.html][Projektstrukturplan]]
+*** * * [[https://docs.google.com/spreadsheets/d/1zWfGHeeVpR7-v9gBqY_zQj-FDmvO3Q6WOvnjjTNrhsI/edit#gid=1342684601][Projektstrukturplan]]
 *** * * [[https://trello.com/b/TDTxpTKT/mdlss2022][KANBAN-Board]]
 *** * * [[test.html][Projektlogbuch/Protokolle]]
 *** * * [[test2.html][Kostenreporting]]
