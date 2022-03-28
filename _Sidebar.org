@@ -1,5 +1,5 @@
 * *Wiki*
-*** * * [[test.html][Home]]
+*** * * [[][Home]]
 *** * * [[test2.html][WebAnwendung]]
 * *Projektakte*
 *** * * [[test.html][Projektauftrag]]
