@@ -1,6 +1,7 @@
-* *Einstieg*
+* *Wiki*
 *** * * [[test.html][Home]]
 *** * * [[test2.html][WebAnwendung]]
-* *Neues*
-
+* *Projektakte*
+*** * * [[test.html][Projektauftrag]]
+*** * * [[test2.html][Projektstrukturplan]]
 
