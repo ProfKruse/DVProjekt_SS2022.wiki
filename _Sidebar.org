@@ -16,6 +16,6 @@
 * *Projektpräsentation*
 *** * * [[test.html][Sprint1]]
 *** * * [[test2.html][Sprint2]]
-*** * * [[test.html][Spritng3]]
+*** * * [[test.html][Sprint3]]
 *** * * [[test2.html][Abschlusspräsentation]]
 
