@@ -4,7 +4,7 @@
 * *Projektakte*
 *** * * [[test.html][Projektauftrag]]
 *** * * [[test2.html][Projektstrukturplan]]
-*** * * [[test2.html][KANBAN-Board]]
+*** * * [[https://trello.com/b/TDTxpTKT/mdlss2022][KANBAN-Board]]
 *** * * [[test.html][Projektlogbuch/Protokolle]]
 *** * * [[test2.html][Kostenreporting]]
 *** * * [[test2.html][Risikoreporting]]
